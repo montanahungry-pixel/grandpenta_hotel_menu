@@ -6,170 +6,69 @@
     <title>GRAND PENTA HOTEL - Menu</title>
     <style>
         :root {
-            --primary-color: #002366; /* Navy Blue ya Kishua */
-            --accent-color: #C5A059;  /* Gold ya Kifalme */
-            --bg-color: #f9f9f9;
-            --text-dark: #333;
+            --primary-color: #002366; 
+            --accent-color: #C5A059;  
+            --bg-color: #f4f7f6;
         }
-
-        body { 
-            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
-            margin: 0; 
-            padding: 0; 
-            background-color: var(--bg-color); 
-            color: var(--text-dark);
-        }
-
-        .header { 
-            background-color: var(--primary-color); 
-            color: white; 
-            padding: 40px 20px; 
-            text-align: center;
-            border-bottom: 5px solid var(--accent-color);
-        }
-
-        .hotel-name { 
-            font-size: 32px; 
-            font-weight: 800; 
-            margin: 0; 
-            letter-spacing: 2px;
-            text-transform: uppercase;
-        }
-
-        .tagline { 
-            font-size: 16px; 
-            margin-top: 10px;
-            font-style: italic;
-            color: var(--accent-color);
-        }
-
-        .container { 
-            padding: 20px; 
-            max-width: 500px; 
-            margin: auto; 
-        }
-
-        .menu-section { 
-            background: white; 
-            margin-bottom: 25px; 
-            border-radius: 15px; 
-            overflow: hidden; 
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
-        }
-
-        .section-title { 
-            background: var(--primary-color); 
-            color: var(--accent-color); 
-            padding: 12px; 
-            font-size: 20px; 
-            font-weight: bold; 
-            text-align: center;
-            border-bottom: 2px solid var(--accent-color);
-        }
-
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; background-color: var(--bg-color); }
+        .header { background: var(--primary-color); color: white; padding: 40px 20px; text-align: center; border-bottom: 5px solid var(--accent-color); }
+        .hotel-name { font-size: 28px; font-weight: 800; margin: 0; text-transform: uppercase; letter-spacing: 1px; }
+        .container { padding: 15px; max-width: 500px; margin: auto; }
+        .menu-section { background: white; margin-bottom: 20px; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .section-title { background: var(--primary-color); color: var(--accent-color); padding: 10px; font-weight: bold; text-align: center; }
+        
+        /* Interactive Item */
         .menu-item { 
-            display: flex; 
-            justify-content: space-between; 
-            padding: 18px 15px; 
-            border-bottom: 1px solid #f0f0f0; 
-            transition: 0.3s;
+            display: flex; justify-content: space-between; padding: 15px; 
+            border-bottom: 1px solid #eee; cursor: pointer; transition: 0.2s;
         }
-
-        .menu-item:last-child { border-bottom: none; }
-
-        .item-name { 
-            font-weight: 600; 
-            font-size: 17px;
-        }
-
-        .item-price { 
-            color: var(--primary-color); 
-            font-weight: 800; 
-            font-size: 17px;
-        }
-
+        .menu-item:active { background-color: #f0f0f0; transform: scale(0.98); }
+        .item-name { font-weight: 600; color: #333; }
+        .item-price { color: var(--primary-color); font-weight: 800; }
+        
         .btn-order { 
-            background: #27ae60; 
-            color: white; 
-            padding: 15px 30px; 
-            border-radius: 30px; 
-            text-decoration: none; 
-            display: block; 
-            margin: 20px auto; 
-            font-weight: bold; 
-            text-align: center;
-            box-shadow: 0 4px 10px rgba(39, 174, 96, 0.3);
+            background: #25D366; color: white; padding: 15px; border-radius: 30px; 
+            text-decoration: none; display: block; margin: 20px auto; font-weight: bold; 
+            text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.2);
         }
-
-        .footer { 
-            margin-top: 40px; 
-            padding: 20px; 
-            font-size: 13px; 
-            color: #888; 
-            text-align: center;
-            background: #fff;
-        }
-
-        .mtemi-brand {
-            color: var(--primary-color);
-            font-weight: bold;
-        }
+        .footer { text-align: center; padding: 20px; font-size: 12px; color: #666; }
     </style>
 </head>
 <body>
 
     <div class="header">
         <h1 class="hotel-name">GRAND PENTA HOTEL</h1>
-        <p class="tagline">"Experience Luxury & Taste in Tabora"</p>
+        <p style="color: var(--accent-color); margin: 5px 0;">Chakula Bora | Huduma ya Kisasa</p>
     </div>
 
     <div class="container">
-        
         <div class="menu-section">
-            <div class="section-title">CHAKULA (FOOD)</div>
+            <div class="section-title">CHAKULA (Gusa kuagiza)</div>
             
-            <div class="menu-item">
-                <span class="item-name">Pilau Kuku Special</span>
+            <div class="menu-item" onclick="location.href='https://wa.me/255752811597?text=Habari, naomba oda ya Pilau Kuku Special'">
+                <span class="item-name">🍗 Pilau Kuku Special</span>
                 <span class="item-price">8,500/=</span>
             </div>
 
-            <div class="menu-item">
-                <span class="item-name">Samaki Choma (Sato)</span>
+            <div class="menu-item" onclick="location.href='https://wa.me/255752811597?text=Habari, naomba oda ya Samaki Choma'">
+                <span class="item-name">🐟 Samaki Choma</span>
                 <span class="item-price">15,000/=</span>
-            </div>
-
-            <div class="menu-item">
-                <span class="item-name">Chips Kuku</span>
-                <span class="item-price">10,000/=</span>
             </div>
         </div>
 
         <div class="menu-section">
-            <div class="section-title">VINYWAJI (DRINKS)</div>
-            
-            <div class="menu-item">
-                <span class="item-name">Juice ya Embe Fresh</span>
+            <div class="section-title">VINYWAJI</div>
+            <div class="menu-item" onclick="location.href='https://wa.me/255752811597?text=Habari, naomba oda ya Juice ya Embe'">
+                <span class="item-name">🥤 Juice ya Embe Fresh</span>
                 <span class="item-price">3,500/=</span>
-            </div>
-
-            <div class="menu-item">
-                <span class="item-name">Wine (Glass)</span>
-                <span class="item-price">7,000/=</span>
-            </div>
-
-            <div class="menu-item">
-                <span class="item-name">Soda zote</span>
-                <span class="item-price">1,500/=</span>
             </div>
         </div>
 
-        <a href="https://wa.me/255XXXXXXXXX" class="btn-order">WEKA ODA SASA</a>
-
+        <a href="https://wa.me/255752811597?text=Habari, nipo hapa hotelini nahitaji huduma." class="btn-order">💬 ONGEA NA HUDUMA KWA WATEJA</a>
     </div>
 
     <div class="footer">
-        <p>Digital Menu Solution by <span class="mtemi-brand">MtemiTech</span></p>
-        <p>© 2026 GRAND PENTA HOTEL - Tabora</p>
+        <p>Mfumo umetengenezwa na <b>MtemiTech Solutions</b></p>
     </div>
 
 </body>
